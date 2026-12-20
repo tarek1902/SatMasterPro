@@ -1,5 +1,5 @@
 #!/bin/sh
-###wget --no-check-certificate -O - https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SatMasterPro/SatMasterPro.sh | /bin/sh
+###wget --no-check-certificate -O - https://raw.githubusercontent.com/tarek1902/SatMasterPro/refs/heads/main/SatMasterPro.sh | /bin/sh
 ###################
 
 echo "install SatMasterPro"
