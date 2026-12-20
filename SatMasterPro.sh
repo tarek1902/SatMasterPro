@@ -35,7 +35,7 @@ sleep 1
 cd / || cd
 rm -f /tmp/SatMasterPro.tar.gz
 
-echo " UPLOADED BY EMIL_NABIL"
+echo " UPLOADED BY TAREK-HANFY"
 sleep 4
 echo ""
 echo ""
