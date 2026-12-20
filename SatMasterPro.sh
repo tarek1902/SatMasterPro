@@ -9,7 +9,7 @@ cd /tmp || exit 1
 
 rm -f /tmp/SatMasterPro.tar.gz
 
-curl -k -L --fail -o /tmp/SatMasterPro.tar.gz "https://github.com/emilnabil/download-plugins/raw/refs/heads/main/SatMasterPro/SatMasterPro.tar.gz"
+curl -k -L --fail -o /tmp/SatMasterPro.tar.gz "https://github.com/tarek1902/SatMasterPro/raw/refs/heads/main/SatMasterPro.tar.gz"
 
 if [ $? -ne 0 ] || [ ! -s /tmp/SatMasterPro.tar.gz ]; then
     echo "ERROR: Download failed!"
